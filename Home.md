@@ -117,3 +117,12 @@ The number of skill points (P) the character gains to spend on learning new spel
 ### Dodge gained per level
 
 The number of dodge percentage points (P) gained per level. The adjustment to X is P / 5.
+
+## Character Species
+
+A Character can be of any species defined by the game. The species affects character progression and how well a character can use certain skills. These affects are described as a vector with each element corresponding to a progression. The affects are multiplied to get a final progression.
+
+### Standard Species
+- [[Human]]
+- [[Elf]]
+- [[Orc]]
