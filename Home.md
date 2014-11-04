@@ -74,4 +74,46 @@ Each piece of armor has the following stats
 
 Learning armor works exactly like learning weapons.
 
-## [[Standard Armor]].
+[[Standard Armor]]
+
+# Players
+
+Players are creatures run by the humans (or AI's) that play the game. Unlike monsters, they are made to persist from one scenario to another, build up XP, and advance their skills. Advancement is done through progressions. Player advancement is determined by their character class.
+
+## Character Classes
+A character class is a vector of weights applied to progressions. The sum of each element in the vector equals X, where X is determined by the individual class. X determines the amount of XP to advance in levels. The formula is XPn = 250 * X * 2n, where n is the level.
+
+## Standard Character Classes
+- [[Fighter]]
+- [[Wizard]]
+- [[Priest]]
+- [[Rogue]]
+
+## Classic Progressions
+### Hit Points gained per Level
+
+The factor here is D, which is the max number of hp a player can receive per level advancement. D can be 2, 4, 6, 8, 10, or 12. The contribution to X based on D is (D / 10).
+
+### Accuracy gained per level
+
+This value is the number of percentage points P added to accuracy for each level. The adjustment to X is P / 5.
+
+### Mana points per level
+
+This value is the number of mana points P gained per level. The adjustment to X is P / 5.
+
+### Weapon skill points gained per level
+
+The number of skill points (P) the cahracter gains to spend on learning different kinds of weapons. The adjustment to X is P / 5.
+
+### Armor skill points gained per level
+
+The numer of skill points (P) the character gains to spend on learning different kinds of armor. The adjustment to X is P / 5
+
+### Spell skill points gained per level
+
+The number of skill points (P) the character gains to spend on learning new spells. The adjustment to X is P / 5
+
+### Dodge gained per level
+
+The number of dodge percentage points (P) gained per level. The adjustment to X is P / 5.
