@@ -49,3 +49,12 @@ Each weapon has the following stats:
 + **wf** - wear flags. indicates the positions the weapon occupies on the body. It is usually G for one-handed weapons and B,G for two-handed weapons.
 + **int skp** - weapon skill points required to learn the weapon (players only)
 + **prerequisites** - list of weapons, one of which must be learned prior to learning this weapon.
+
+## Learning Weapons
+
+The goal of forcing players to learn weapons is so wizards will tend to stick to daggers, but it doesn't prevent a wizard from learning a longsword.
+
+Each weapon type (in a specific sense - longsword and silver longsword are two different types) has a number of skill points required to learn it. a weapon must be learned before it can be wielded. a player gains skill points when they level. Whether or not a player has to own a weapon before they can learn it is up to the game. Some games might want the player to spend skill points at a guild. Others might argue you can pick it up as you go along. Having prequisites is a way of forcing some kind of progression. Only one of the prerequisites for a weapon must be learned prior to this weapon, so players can approach the same weapon from multiple paths. An example would be from stick to boken to longsword, or from dagger to shortsword to longsword. Stick can also go to club, quarterstaff, or spear. Quarterstaff can go to mage's staff. spear can go to halberd or javelin.
+
+[[Standard Weapons]]
+
