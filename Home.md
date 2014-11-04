@@ -58,3 +58,20 @@ Each weapon type (in a specific sense - longsword and silver longsword are two d
 
 [[Standard Weapons]]
 
+# Armor
+
+Armor can be worn on different parts of the body according to its wear flags. It can help the creature dodge attacks and absorb damage
+
+Each piece of armor has the following stats
++ **per dod** - bonus to dodge
++ **int abs** - damage absorbed
++ **sz** - match the size of the creature that can wear this armor
++ **wf* - flags indicating where on the body this armor occupies
++ **int skp** - number of armor skill points required to learn the armor
++ **prerequisites** - one of the armors listed in this list must be learned prior to learning this armor
+
+## Learning Armor
+
+Learning armor works exactly like learning weapons.
+
+## [[Standard Armor]].
