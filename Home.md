@@ -36,3 +36,16 @@ Creatures have the following attributes:
     - **S** - Small (Halfling)
     - **M** - Medium (Human)
     - **L** - Large (Ogre)
+
+# Weapons
+
+Weapons can be wielded by capable players and monsters and used in combat to augment the creature's accuracy and damage.
+
+Each weapon has the following stats:
++ **per acc** - accuracy bonus from using this weapon.
++ **rnd dam** - damage done with this weapon.
++ **int spd** - speed of this weapon. Added to initiative.
++ **sz** - size of the creature that can use this weapon.
++ **wf** - wear flags. indicates the positions the weapon occupies on the body. It is usually G for one-handed weapons and B,G for two-handed weapons.
++ **int skp** - weapon skill points required to learn the weapon (players only)
++ **prerequisites** - list of weapons, one of which must be learned prior to learning this weapon.
