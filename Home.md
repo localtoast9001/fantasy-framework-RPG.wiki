@@ -7,3 +7,32 @@ There are different data types expressed here for properties on objects. They ar
 - **int** - integer
 - **per** - percent (really the same as an integer)
 - **rnd** - random spread which evaluates to either an integer or percent depending on usage. It has the form <X,Y,Z> or X d Y + Z, where X is the number of rolls to perform on a dice of Y sides then add Z.
+
+# Simulating the Game
+
+The game is a series of rounds in which each component can perform one primitive action. A round can be from 15 seconds to a minute depending on how the game defines what a primitive action is. Each round consists of a declaration phase and an execution phase. In the declaration phase, each component or entity declares what it is going to do for that round based on the current state. Declarations happen in parallel, so one component cannot use the declaration of another to determine its own declaration. The execution phase sorts the actions to be performed chronologically and performs the actions. If an action cannot be performed, it is discarded. 
+
+# Creatures
+
+Creatures inhabit the game world and perform the primitive actions. Players and monsters are both creatures, and the rules that apply to creatures applies to both
+
+Creatures have the following attributes:
++ **int hp** - Health Points. A number indicating how damaged a creature is. When hp reaches 0, the creature dies.
++ **int fhp** - Full Health Points. The number of health points the creature has at full health.
++ **per acc** - Accuracy. The base chance the creature has to hit something in combat.
++ **per db** - Dodge Base. The base chance the creature has to dodge something in combat.
++ **per ab** - Absorb Base. The amount of damage absorbed by the creature naturally.
++ **int mv** - Movement. The number of meters the creature can move in on round.
++ **wf** - Wear Flags. Flags indicating the different places of the creature's body it can wear things.
+    - **A** - Aegis (Body)
+    - **B** - Block (Shield)
+    - **C** - Calf (Legs)
+    - **D** - Deltoid (shoulders)
+    - **E** - Extensions (Arms)
+    - **F** - Feet
+    - **G** - Gun (weapon hand)
+    - **H** - Head
++ **sz** - size. Size of the creature determines the places where it can occupy and what kind of equipment it can wear.
+    - **S** - Small (Halfling)
+    - **M** - Medium (Human)
+    - **L** - Large (Ogre)
