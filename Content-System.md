@@ -14,23 +14,24 @@ The content object is the base class of all distributable content and describes 
 + **Image** - (optional) An image thumbnail for the content.
 
 # Description Mark-up
-Description mark-up controls layout of the text description and can be interpretted for display on a console or browser. The content developer cannot assume fixed width fonts, specific line widths, margins, or spacing.
+Description mark-up controls layout of the text description and can be interpreted for display on a console or browser. The content developer cannot assume fixed width fonts, specific line widths, margins, or spacing.
 
-Like HTML, the format is divided into block and span elements. While descriptions can be transmitted in many formats, the formats have to tranform to this format to be rendered universally. The basic grammar nodes are as follows:
-1 description :: block_type*
-2 block_type :: paragraph | table | unordered_list | ordered_list | blockquote
-3 paragraph :: span_type* 
-4 table :: table_row*
-5 unordered_list :: list_element*
-6 ordered_list :: list_element*
-7 blockquote :: text
-8 span_type :: text | bold | italic | reference
-9 table_row :: table_cell*
-10 list_element :: block_type*
-11 bold :: span_type
-12 italic :: span_type
-13 reference :: Content Id with optional text for display
-14 table_cell :: cell | header
-15 cell :: block_type*
-16 header :: block_type*
+Like HTML, the format is divided into block and span elements. While descriptions can be transmitted in many formats, the formats have to transform to this format to be rendered universally. The basic grammar nodes are as follows:
+
+1. description :: block_type*
+1. block_type :: paragraph | table | unordered_list | ordered_list | blockquote
+1. paragraph :: span_type* 
+1. table :: table_row*
+1. unordered_list :: list_element*
+1. ordered_list :: list_element*
+1. blockquote :: text
+1. span_type :: text | bold | italic | reference
+1. table_row :: table_cell*
+1. list_element :: block_type*
+1. bold :: span_type
+1. italic :: span_type
+1. reference :: Content Id with optional text for display
+1. table_cell :: cell | header
+1. cell :: block_type*
+1. header :: block_type*
 
